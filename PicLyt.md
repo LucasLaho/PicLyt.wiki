@@ -2,8 +2,8 @@
 
 # L'équipe PicLyt
 
-* Lucas LAHOUGUE : 
+* **Lucas LAHOUGUE** : 
 
-* Yohan CHAGNEAU : 
+* **Yohan CHAGNEAU** : 
 
-* Thierry HEUBO : 
+* **Thierry HEUBO** : 
