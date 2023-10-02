@@ -8,4 +8,4 @@ quoi mettre dans chaque paragraphe de membre : éducation et une expérience per
 
 * **Yohan CHAGNEAU** : Également élève ingénieur en option IoT à l’école supérieure d’ingénieurs de Rennes(ESIR) , il suit le cursus de double diplomation avec l’UQAC en maîtrise informatique. Yohan a découvert le développement mobile lors d’un cours à l’ESIR, par binôme il a dû réaliser une application proposant différents jeux, utilisant par exemple une base de données ou encore les capteurs du téléphone. Cette expérience s’étant révélée très enrichissante, il a souhaité redécouvrir cette univers. Son rôle 
 
-* **Thierry HEUBO** : 
+* **Thierry HEUBO** : Élève en cycle ingénieur en informatique à 3il ingénieurs de Limoges, il suit un cursus classique de maitrise en informatique à l'Université du Québec à Chicoutimi (UQAC). Thierry se forme en entreprise dans un contexte de développement en Big Data et en autodidacte dans le domaine de développement de logiciels. Cette année, il a été pris de curiosité de découvrir le monde du développement mobile et est plein de motivation de mettre sur pied son premier projet. 
