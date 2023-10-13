@@ -14,12 +14,12 @@ Possibilité :
 (-) : Certains services premium sont payants, une expérience collaborative limitée
 - FamilyAlbum:
 
-+ : Partage facile avec des membres de la famille, création automatique d'albums par mois, possibilité de tirage des photos
-- : Centré pour la famille, on ne peut pas créer d'album sur un thème particulier
+(+) : Partage facile avec des membres de la famille, création automatique d'albums par mois, possibilité de tirage des photos  
+(-) : Centré pour la famille, on ne peut pas créer d'album sur un thème particulier
 - Cluster:
 
-+ : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints
-- : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant
+(+) : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints  
+(-) : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant
 
 **Valeur ajoutée de notre application:**
 - Facilité d'utilisation : Une interface intuitive permettant même aux utilisateurs novices de créer et de partager des albums en toute simplicité
