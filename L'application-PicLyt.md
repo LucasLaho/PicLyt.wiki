@@ -12,11 +12,17 @@ Possibilité :
 
 Points Forts : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes.
 Points Faibles : Certains services premium sont payants, une expérience collaborative limitée.
-- Facebook Moments:
+- FamilyAlbum:
 
-Points Forts : Partage facile avec des amis sur Facebook, reconnaissance automatique des visages, création automatique d'albums.
-Points Faibles : Dépendance à Facebook, manque de contrôle sur la vie privée.
+Points Forts : Partage facile avec des membres de la famille, création automatique d'albums par mois, possibilité de tirage des photos.
+Points Faibles : Centré pour la famille, on ne peut pas créer d'album sur un thème particulier.
 - Cluster:
 
 Points Forts : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints.
 Points Faibles : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant.
+
+**Valeur ajoutée de notre application:**
+- Facilité d'Utilisation : Une interface intuitive permettant même aux utilisateurs novices de créer et de partager des albums en toute simplicité.
+- Utilisation entièrement gratuite et sans abonnement premium 
+- Confidentialité et Contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes.
+- Expérience Collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative.
