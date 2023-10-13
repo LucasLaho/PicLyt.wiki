@@ -26,3 +26,5 @@ Points Faibles : Interface utilisateur parfois complexe, certaines fonctionnalit
 - Utilisation entièrement gratuite et sans abonnement premium 
 - Confidentialité et Contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes.
 - Expérience Collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative.
+
+En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
