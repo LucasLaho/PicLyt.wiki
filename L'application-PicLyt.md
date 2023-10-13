@@ -6,3 +6,14 @@ Les fonctionnalités de l'application sont les suivantes:
 
 Possibilité : 
 - Exploration : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas)...
+
+**Applications Compétitrices :**
+- Google Photos
+Points Forts : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes.
+Points Faibles : Certains services premium sont payants, une expérience collaborative limitée.
+- Facebook Moments
+Points Forts : Partage facile avec des amis sur Facebook, reconnaissance automatique des visages, création automatique d'albums.
+Points Faibles : Dépendance à Facebook, manque de contrôle sur la vie privée.
+- Cluster
+Points Forts : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints.
+Points Faibles : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant.
