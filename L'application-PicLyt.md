@@ -10,9 +10,7 @@ Possibilité :
 **Applications compétitrices :**
 - Google Photos :
 
-(+) : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes
-
-(-) : Certains services premium sont payants, une expérience collaborative limitée
+(+) : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes  (-) : Certains services premium sont payants, une expérience collaborative limitée
 - FamilyAlbum:
 
 + : Partage facile avec des membres de la famille, création automatique d'albums par mois, possibilité de tirage des photos
