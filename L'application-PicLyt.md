@@ -3,4 +3,5 @@ Les fonctionnalités de l'application sont les suivantes:
 - Création d'Albums Collaboratifs : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes à l'aide d'un lien, le créateur de l'Album a les pleins pouvoirs sur cet Album. 
 - Partage Facile : Partagez des albums avec vos amis et des membres de votre famille via des liens partageables ou des invitations directes.
 - Interactif : Les membres de l'album peuvent laisser des commentaires, aimer les photos !
+
 Possibilité : - Exploration : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas)...
