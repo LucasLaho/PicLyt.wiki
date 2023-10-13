@@ -11,6 +11,7 @@ Possibilité :
 - Google Photos :
 
 (+) : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes
+
 (-) : Certains services premium sont payants, une expérience collaborative limitée
 - FamilyAlbum:
 
