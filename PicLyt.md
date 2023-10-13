@@ -8,7 +8,7 @@ Bienvenue sur le Wiki de l'équipe PicLyt ! Nous sommes des passionnés de techn
 
 * **Thierry HEUBO** : Élève en cycle ingénieur en informatique à 3il ingénieurs de Limoges, il suit un cursus classique de maîtrise en informatique à l'Université du Québec à Chicoutimi (UQAC). Thierry se forme en entreprise dans un contexte de développement en Big Data et en autodidacte dans le domaine de développement de logiciels. Cette année, il a été pris de curiosité de découvrir le monde du développement mobile et est plein de motivation de mettre sur pied son premier projet. 
 
-Le rôle des 3 membres de l'équipe va être Développeur avec comme principales responsabilités:
+**Le rôle des 3 membres de l'équipe va être Développeur avec comme principales responsabilités:**
 - Concevoir et développer les fonctionnalités principales de l'application pour la plateforme Android
 - Travailler sur l'intégration de la base de données
 - Participer à l'analyse des données générées par l'application pour aider à prendre des décisions basées sur les données, comme de l'analyse comportementale des utilisateurs pour pouvoir améliorer l'expérience utilisateur.
