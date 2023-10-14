@@ -58,11 +58,11 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 
 # 4. PLAN TECHNIQUE
 
-## User flow
+# 5. User flow
 
-## Croquis
+# 6. Croquis
 
-## Wireframe
+# 7. Wireframe
 
 # 8. CONCLUSION
 
