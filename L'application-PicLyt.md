@@ -12,7 +12,9 @@ Les fonctionnalités de l'application sont les suivantes :
 
 ## Utilisateurs
 
-
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/1.png)
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/2.png)
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/3.png)
 
 **Applications compétitrices :**
 - Google Photos :
