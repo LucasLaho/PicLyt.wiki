@@ -23,7 +23,7 @@ Les fonctionnalités de l'application sont les suivantes :
 (+) : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints  
 (-) : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant
 
-**Valeur ajoutée de notre application:**
+**Valeur ajoutée de notre application :**
 - Facilité d'utilisation : Une interface intuitive permettant même aux utilisateurs novices de créer et de partager des albums en toute simplicité
 - Utilisation entièrement gratuite et sans abonnement premium 
 - Confidentialité et contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes
