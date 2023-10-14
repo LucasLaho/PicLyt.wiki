@@ -6,9 +6,7 @@ Les fonctionnalités de l'application sont les suivantes :
 - Création d'albums collaboratifs : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
 - Partage facile : Partagez des albums avec vos amis et des membres de votre famille via des liens partageables ou des invitations directes
 - Interactif : Les membres de l'album peuvent laisser des commentaires et aimer les photos
-
-**Possibilité :** 
-- Exploration : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas)...
+- Exploration (v2) : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
 
 ## Utilisateurs
 
@@ -16,24 +14,34 @@ Les fonctionnalités de l'application sont les suivantes :
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image2.png)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image3.png)
 
-**Applications compétitrices :**
+## Applications compétitrices
+
 - Google Photos :
 
 (+) : Stockage gratuit de photos de haute qualité, reconnaissance faciale avancée, fonctionnalités de recherche puissantes  
 (-) : Certains services premium sont payants, une expérience collaborative limitée
-- FamilyAlbum:
+
+- FamilyAlbum :
 
 (+) : Partage facile avec des membres de la famille, création automatique d'albums par mois, possibilité de tirage des photos  
 (-) : Centré pour la famille, on ne peut pas créer d'album sur un thème particulier
-- Cluster:
+
+- Cluster :
 
 (+) : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints  
 (-) : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant
 
-**Valeur ajoutée de notre application :**
+## Valeur ajoutée
+
 - Facilité d'utilisation : Une interface intuitive permettant même aux utilisateurs novices de créer et de partager des albums en toute simplicité
 - Utilisation entièrement gratuite et sans abonnement premium 
 - Confidentialité et contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes
 - Expérience collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative
+
+## User flow
+
+## Croquis
+
+## Wireframe
 
 En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
