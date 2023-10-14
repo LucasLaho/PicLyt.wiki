@@ -3,6 +3,10 @@
 ### **2. Ses fonctionnalités**
 ### **3. Plan Marketing**
 ### **4. Plan Technique**
+### **5. USER FLOW**
+### **6. CROQUIS**
+### **7. WIREFRAME**
+### **8. CONCLUSION**
 
 # 1. PRÉSENTATION
 
@@ -59,5 +63,7 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 ## Croquis
 
 ## Wireframe
+
+# 8. CONCLUSION
 
 En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
