@@ -60,6 +60,8 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 
 # 5. USER FLOW
 
+Ceci est temporaire et subira surement des rajouts et/ou modifications. 
+
 # 6. CROQUIS
 
 # 7. WIREFRAME
