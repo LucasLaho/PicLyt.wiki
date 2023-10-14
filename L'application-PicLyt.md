@@ -62,6 +62,8 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 
 Ceci est temporaire et subira surement des rajouts et/ou modifications. 
 
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/User%20Flow%20Template.jpg)
+
 # 6. CROQUIS
 
 # 7. WIREFRAME
