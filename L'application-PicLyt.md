@@ -3,10 +3,10 @@
 ### **2. Ses fonctionnalités**
 ### **3. Plan Marketing**
 ### **4. Plan Technique**
-### **5. USER FLOW**
-### **6. CROQUIS**
-### **7. WIREFRAME**
-### **8. CONCLUSION**
+### **5. User Flow**
+### **6. Croquis**
+### **7. Wireframe**
+### **8. Conclusion**
 
 # 1. PRÉSENTATION
 
@@ -58,11 +58,11 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 
 # 4. PLAN TECHNIQUE
 
-# 5. User flow
+# 5. USER FLOW
 
-# 6. Croquis
+# 6. CROQUIS
 
-# 7. Wireframe
+# 7. WIREFRAME
 
 # 8. CONCLUSION
 
