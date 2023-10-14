@@ -8,6 +8,8 @@ Les fonctionnalités de l'application sont les suivantes :
 - Interactif : Les membres de l'album peuvent laisser des commentaires et aimer les photos
 - Exploration (v2) : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
 
+# Général
+
 ## Utilisateurs
 
 Les trois proto-personas suivant ont pour but de représenter des individus susceptibles d'utiliser notre application. Leurs différents objectifs, frustrations et personnalités est un moyen de soutenir notre prise de décision quant à la conception de l'application.
@@ -39,6 +41,8 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 - Utilisation entièrement gratuite et sans abonnement premium 
 - Confidentialité et contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes
 - Expérience collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative
+
+# Technique
 
 ## User flow
 
