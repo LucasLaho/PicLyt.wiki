@@ -13,7 +13,7 @@ Bienvenue sur le Wiki de l'équipe PicLyt ! Nous sommes des passionnés de techn
 
 # Rôles
 
-**Les trois membres de l'équipe vont être développeurs avec comme principales responsabilités:**
+Les trois membres de l'équipe vont être développeurs avec comme principales responsabilités :
 - Concevoir et développer les fonctionnalités principales de l'application pour la plateforme Android
 - Travailler sur la base de données et son intégration
 - Participer à l'analyse des données générées par l'application pour aider à prendre des décisions comme l'amélioration de l'expérience utilisateur
