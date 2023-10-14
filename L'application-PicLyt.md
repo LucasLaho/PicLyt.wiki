@@ -10,6 +10,8 @@ Les fonctionnalités de l'application sont les suivantes :
 
 ## Utilisateurs
 
+Les trois proto-personas suivant ont pour but de représenter des individus susceptibles d'utiliser notre application. Leurs différents objectifs, frustrations et personnalités est un moyen de soutenir notre prise de décision quant à la conception de l'application.
+
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image1.png)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image2.png)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image3.png)
