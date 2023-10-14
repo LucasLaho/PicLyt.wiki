@@ -1,6 +1,7 @@
 _**PicLyt**_ est une application d'album photo partagé innovante conçue pour les amateurs de photographie qui souhaitent capturer, partager et revivre des moments spéciaux avec leurs proches. L'application offre une plateforme conviviale où les utilisateurs peuvent créer des albums photo collaboratifs, inviter leurs amis et/ou des membres de leur famille à y contribuer. 
 
 Son but est de créer des souvenirs partagés à travers des photos et des commentaires. Avec PicLyt, chaque utilisateur peut créer des albums pour des événements spéciaux tels que le mariage de sa tante Caro, des voyages avec ses amis, la fête d'anniversaire de son chien, et bien plus encore.
+
 Les fonctionnalités de l'application sont les suivantes : 
 - Création d'albums collaboratifs : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
 - Partage facile : Partagez des albums avec vos amis et des membres de votre famille via des liens partageables ou des invitations directes
