@@ -1,5 +1,5 @@
 # SOMMAIRE
-1. ****
+1. **Présentation de l'application**
 2. **Ses fonctionnalités**
 3. **Plan Marketing**
 4. **Plan Technique**
