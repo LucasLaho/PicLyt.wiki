@@ -1,12 +1,12 @@
 # SOMMAIRE
-### **1. Présentation de l'application**
-### **2. Ses fonctionnalités**
-### **3. Plan Marketing**
-### **4. Plan Technique**
-### **5. User Flow**
-### **6. Croquis**
-### **7. Wireframe**
-### **8. Conclusion**
+1. **Présentation de l'application**
+2. **Ses fonctionnalités**
+3. **Plan Marketing**
+4. **Plan Technique**
+5. **User Flow**
+6. **Croquis**
+7. **Wireframe**
+8. **Conclusion**
 
 # 1. PRÉSENTATION
 
