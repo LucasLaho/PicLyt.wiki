@@ -10,6 +10,10 @@ Les fonctionnalités de l'application sont les suivantes :
 **Possibilité :** 
 - Exploration : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas)...
 
+## Utilisateurs
+
+
+
 **Applications compétitrices :**
 - Google Photos :
 
