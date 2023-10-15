@@ -55,7 +55,8 @@ Ceci est temporaire et subira surement des rajouts et/ou modifications.
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/User%20Flow%20Template.jpg)
 
 # 6. CROQUIS
-[](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023.pdf)
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0001.jpg)
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0002.jpg)
 # 7. WIREFRAME
 https://www.figma.com/file/tqSt91FcscIvI01AKAOPhz/Untitled-(Copy)?type=design&node-id=0%3A1&mode=design&t=vuaTYIqaALsQ7DRd-1
 # 8. CONCLUSION
