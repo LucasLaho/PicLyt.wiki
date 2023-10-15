@@ -57,7 +57,7 @@ Ceci est temporaire et subira surement des rajouts et/ou modifications.
 # 6. CROQUIS
 [](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023.pdf)
 # 7. WIREFRAME
-
+https://www.figma.com/file/tqSt91FcscIvI01AKAOPhz/Untitled-(Copy)?type=design&node-id=0%3A1&mode=design&t=vuaTYIqaALsQ7DRd-1
 # 8. CONCLUSION
 
 En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
