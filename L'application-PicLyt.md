@@ -7,10 +7,10 @@ Son but est de créer des souvenirs partagés à travers des photos et des comme
 # 2. FONCTIONNALITÉS
 
 Les fonctionnalités de l'application sont les suivantes : 
-- Création d'albums collaboratifs : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
-- Partage facile : Partagez des albums avec vos amis et des membres de votre famille via des liens partageables ou des invitations directes
-- Interactif : Les membres de l'album peuvent laisser des commentaires et aimer les photos
-- Exploration (v2) : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
+- **Création d'albums collaboratifs** : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
+- **Partage facile** : Partagez des albums avec vos amis et des membres de votre famille via des liens partageables ou des invitations directes
+- **Interactif** : Les membres de l'album peuvent laisser des commentaires et aimer les photos
+- **Exploration (v2)** : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
 
 # 3. PLAN MARKETING
 
