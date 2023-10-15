@@ -1,13 +1,3 @@
-# SOMMAIRE
-1. **Présentation de l'application**
-2. **Ses fonctionnalités**
-3. **Plan Marketing**
-4. **Plan Technique**
-5. **User Flow**
-6. **Croquis**
-7. **Wireframe**
-8. **Conclusion**
-
 # 1. PRÉSENTATION
 
 _**PicLyt**_ est une application d'album photo partagé innovante conçue pour les amateurs de photographie qui souhaitent capturer, partager et revivre des moments spéciaux avec leurs proches. L'application offre une plateforme conviviale où les utilisateurs peuvent créer des albums photo collaboratifs, inviter leurs amis et/ou des membres de leur famille à y contribuer. 
