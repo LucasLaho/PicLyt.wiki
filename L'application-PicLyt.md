@@ -55,7 +55,7 @@ Ceci est temporaire et subira surement des rajouts et/ou modifications.
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/User%20Flow%20Template.jpg)
 
 # 6. CROQUIS
-
+https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023.pdf
 # 7. WIREFRAME
 
 # 8. CONCLUSION
