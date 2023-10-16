@@ -56,14 +56,14 @@ Ce user flow représente l'ensemble des chemins possibles qu'un utilisateur peut
 
 ## Croquis
 
-Ces croquis représentent
+Ces croquis représentent différentes façons auxquelles nous avons pensé pour créer un album et ajouter des photos dans un album dans notre application.
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0001.jpg)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0002.jpg)
 
 ## Wireframe
 
-Le lien suivant
+Le lien suivant redirige vers le wireframe de notre application. Il s'agit d'un schéma cliquable de la structure et des fonctionnalités de notre application.
 
 https://www.figma.com/file/tqSt91FcscIvI01AKAOPhz/Untitled-(Copy)?type=design&node-id=0%3A1&mode=design&t=vuaTYIqaALsQ7DRd-1
 
