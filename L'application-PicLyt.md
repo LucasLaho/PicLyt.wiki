@@ -1,10 +1,10 @@
-# 1. PRÉSENTATION
+# Présentation
 
 _**PicLyt**_ est une application d'album photo partagé innovante conçue pour les amateurs de photographie qui souhaitent capturer, partager et revivre des moments spéciaux avec leurs proches. L'application offre une plateforme conviviale où les utilisateurs peuvent créer des albums photo collaboratifs, inviter leurs amis et/ou des membres de leur famille à y contribuer. 
 
 Son but est de créer des souvenirs partagés à travers des photos et des commentaires. Avec PicLyt, chaque utilisateur peut créer des albums pour des événements spéciaux tels que le mariage de sa tante Caro, des voyages avec ses amis, la fête d'anniversaire de son chien, et bien plus encore.
 
-# 2. FONCTIONNALITÉS
+# Fonctionnalités
 
 Les fonctionnalités de l'application sont les suivantes : 
 - **Création d'albums collaboratifs** : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
@@ -12,7 +12,7 @@ Les fonctionnalités de l'application sont les suivantes :
 - **Interactif** : Les membres de l'album peuvent laisser des commentaires et aimer les photos
 - **Exploration (v2)** : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
 
-# 3. PLAN MARKETING
+# Plan marketing
 
 ## Utilisateurs
 
@@ -46,19 +46,25 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 - Confidentialité et contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes
 - Expérience collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative
 
-# 4. PLAN TECHNIQUE
+# Plan technique
 
-# 5. USER FLOW
+## User flow
 
-Ceci est temporaire et subira surement des rajouts et/ou modifications. 
+Ce user flow représente l'ensemble des chemins possibles qu'un utilisateur peut prendre sur l'application. Celui-ci est temporaire et subira probablement des rajouts et/ou modifications. 
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/User%20Flow%20Template.jpg)
 
-# 6. CROQUIS
+## Croquis
+
+Ces croquis représentent
+
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0001.jpg)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0002.jpg)
-# 7. WIREFRAME
+
+## Wireframe
+
+Le lien suivant
+
 https://www.figma.com/file/tqSt91FcscIvI01AKAOPhz/Untitled-(Copy)?type=design&node-id=0%3A1&mode=design&t=vuaTYIqaALsQ7DRd-1
-# 8. CONCLUSION
 
 En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
