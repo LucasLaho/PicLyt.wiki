@@ -73,12 +73,14 @@ En résumé, PicLyt offre une solution conviviale et collaborative pour les amat
 
 ## Prototype alpha
 
+Nous avons effectué un premier rendu au cours de la conception de notre application.
+
 ### Evolution du concept de l'application
 
-Il est très probable que le concept ait changé entre la présentation du concept de l’application et la présentation du prototype alpha. Documentez et justifiez les changements que vous avez mis en place. Assurez-vous de justifier ces changements en prenant en compte vos personas, l’utilisabilité de votre application ainsi que la faisabilité des modifications proposées
+(Il est très probable que le concept ait changé entre la présentation du concept de l’application et la présentation du prototype alpha. Documentez et justifiez les changements que vous avez mis en place. Assurez-vous de justifier ces changements en prenant en compte vos personas, l’utilisabilité de votre application ainsi que la faisabilité des modifications proposées. Au moins trois changements ont été explorés ou mis en place. Une justification complète est présentée pour chaque modification, faisant référence aux personas, l’impact des modifications proposées sur l’utilisabilité de l’application ainsi que la faisabilité des modifications proposées. Les changements proposés sont clairement visuellement présentés via l’utilisation de wireframes (avant vs après pour chaque changement))
 
 ### Fonctionnalités
 
-Le prototype alpha devrait permettre l’utilisation des fonctionnalités et interfaces principales de votre application. Le journal de conception doit faire état des fonctionnalités que vous avez intégrées dans votre application, les approches et outils utilisés pour en faire l’implémentation (activités, fragments, services, bases de données, etc.)
+(Le prototype alpha devrait permettre l’utilisation des fonctionnalités et interfaces principales de votre application. Le journal de conception doit faire état des fonctionnalités que vous avez intégrées dans votre application, les approches et outils utilisés pour en faire l’implémentation (activités, fragments, services, bases de données, etc.))
 
 ## Final
