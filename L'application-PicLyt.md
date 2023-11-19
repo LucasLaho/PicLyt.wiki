@@ -68,3 +68,17 @@ Le lien suivant redirige vers le wireframe de notre application. Il s'agit d'un 
 https://www.figma.com/file/tqSt91FcscIvI01AKAOPhz/Untitled-(Copy)?type=design&node-id=0%3A1&mode=design&t=vuaTYIqaALsQ7DRd-1
 
 En résumé, PicLyt offre une solution conviviale et collaborative pour les amateurs de photographie et les personnes souhaitant partager des moments spéciaux avec leurs proches, répondant ainsi à un besoin fondamental de connexion à travers les souvenirs visuels partagés, tout cela gratuitement.
+
+# Journal de conception
+
+## Prototype alpha
+
+### Evolution du concept de l'application
+
+Il est très probable que le concept ait changé entre la présentation du concept de l’application et la présentation du prototype alpha. Documentez et justifiez les changements que vous avez mis en place. Assurez-vous de justifier ces changements en prenant en compte vos personas, l’utilisabilité de votre application ainsi que la faisabilité des modifications proposées
+
+### Fonctionnalités
+
+Le prototype alpha devrait permettre l’utilisation des fonctionnalités et interfaces principales de votre application. Le journal de conception doit faire état des fonctionnalités que vous avez intégrées dans votre application, les approches et outils utilisés pour en faire l’implémentation (activités, fragments, services, bases de données, etc.)
+
+## Final
