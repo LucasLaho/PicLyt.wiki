@@ -4,7 +4,7 @@ _**PicLyt**_ est une application d'album photo partagé innovante conçue pour l
 
 Son but est de créer des souvenirs partagés à travers des photos et des commentaires. Avec PicLyt, chaque utilisateur peut créer des albums pour des événements spéciaux tels que le mariage de sa tante Caro, des voyages avec ses amis, la fête d'anniversaire de son chien, et bien plus encore.
 
-# Fonctionnalités
+## Fonctionnalités
 
 Les fonctionnalités de l'application sont les suivantes : 
 - **Création d'albums collaboratifs** : Les utilisateurs peuvent créer des albums photo et inviter d'autres personnes et le créateur a les pleins pouvoirs sur celui-ci
@@ -12,9 +12,9 @@ Les fonctionnalités de l'application sont les suivantes :
 - **Interactif** : Les membres de l'album peuvent laisser des commentaires et aimer les photos
 - **Exploration (v2)** : Explorez des albums photo publics créés par d'autres utilisateurs, découvrez de nouvelles expériences autour de vous (ou pas) ...
 
-# Plan marketing
+## Plan marketing
 
-## Utilisateurs
+### Utilisateurs
 
 Les trois proto-personas suivant ont pour but de représenter des individus susceptibles d'utiliser notre application. Leurs différents objectifs, frustrations et personnalités sont des moyens de soutenir notre prise de décision quant à la conception de l'application.
 
@@ -22,7 +22,7 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image2.png)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/image3.png)
 
-## Applications compétitrices
+### Applications compétitrices
 
 - Google Photos :
 
@@ -39,29 +39,29 @@ Les trois proto-personas suivant ont pour but de représenter des individus susc
 (+) : Albums privés et sécurisés, fonctionnalités de commentaires et de réactions, partage facile avec des groupes restreints  
 (-) : Interface utilisateur parfois complexe, certaines fonctionnalités nécessitent un abonnement payant
 
-## Valeur ajoutée
+### Valeur ajoutée
 
 - Facilité d'utilisation : Une interface intuitive permettant même aux utilisateurs novices de créer et de partager des albums en toute simplicité
 - Utilisation entièrement gratuite et sans abonnement premium 
 - Confidentialité et contrôle : Les utilisateurs ont un contrôle total sur la confidentialité de leurs albums, avec des options pour les rendre publics, privés ou accessibles uniquement via des invitations directes
 - Expérience collaborative : Les fonctionnalités de commentaires et d'interactions en temps réel favorisent l'engagement des utilisateurs, créant ainsi une expérience sociale et collaborative
 
-# Plan technique
+## Plan technique
 
-## User flow
+### User flow
 
 Ce user flow représente l'ensemble des chemins possibles qu'un utilisateur peut prendre sur l'application. Celui-ci est temporaire et subira probablement des rajouts et/ou modifications. 
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/User%20Flow%20Template.jpg)
 
-## Croquis
+### Croquis
 
 Ces croquis représentent différentes façons auxquelles nous avons pensé pour créer un album et ajouter des photos dans un album dans notre application.
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0001.jpg)
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/Note_14_oct._2023_page-0002.jpg)
 
-## Wireframe
+### Wireframe
 
 Le lien suivant redirige vers le wireframe de notre application. Il s'agit d'un schéma cliquable de la structure et des fonctionnalités de notre application.
 
