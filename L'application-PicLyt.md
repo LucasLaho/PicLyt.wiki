@@ -89,7 +89,7 @@ L'inscription via les services annexes comme Google a été choisi pour facilite
 
 Par exemple notre persona commun comme 
 
-* La réorganisation du menu principal : 
+*`_** La réorganisation du menu principal**_` : 
 
 Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
 
