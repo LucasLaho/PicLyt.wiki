@@ -111,11 +111,10 @@ La liste des possibilités de la boutique est encore en pleine révision.
 
 ### Fonctionnalités
 
-(Le prototype alpha devrait permettre l’utilisation des fonctionnalités et interfaces principales de votre application. Le journal de conception doit faire état des fonctionnalités que vous avez intégrées dans votre application, les approches et outils utilisés pour en faire l’implémentation (activités, fragments, services, bases de données, etc.))
-
 Parmi les fonctionnalités en date déjà présentes, on peut retrouver : 
 ** _**L'implémentation de la fonctionnalité de connexion et inscription**_ : Pour effectuer cela, nous nous sommes concentrés sur la mise en place de *firebase* sur notre projet depuis lequel nous administrons la création de compte et la gestion des utilisateurs.
 
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/firebaseAuth.png)
 
 ** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utiliser les fonctions de l'outil navController et firebase en ce qui s'agit de conserver les informations de connexion (Session)
 
