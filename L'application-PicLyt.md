@@ -95,7 +95,7 @@ L'inscription via les services annexes comme Google a été choisi pour facilite
 
 Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
 
-https://github.com/LucasLaho/PicLyt/blob/main/images/OldHomePage.png
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/OldHomePage.png)
 
 Mais nous avons jugé plus appropriés de revoir cette disposition en y apportant du comfort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours plus rendre fluide l'experience utilisateur. 
 
