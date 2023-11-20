@@ -77,7 +77,7 @@ Nous avons effectué un premier rendu au cours de la conception de notre applica
 
 ### Evolution du concept de l'application
 
-Au cours de multiples brainstorming, nous avons choisi d'apporter certains changements majeurs dans notre vision de l'utilisation de notre application. Certaines peuvent être qualifiés d'accessoires mais apportent tout de même un comfort d'utilisation non négligeable. Parmi les changements opérés, on retrouve : 
+Au cours de multiples brainstorming, nous avons choisi d'apporter certains changements majeurs dans notre vision de l'utilisation de notre application. Certains peuvent être qualifiés d'accessoires mais apportent tout de même un confort d'utilisation non négligeable. Parmi les changements opérés, on retrouve : 
 
 * _**La création de compte et l'inscription via les services annexes comme Google**_ : 
 
@@ -87,23 +87,23 @@ Laisser cette liberté à l'utilisateur de créer ou non un compte englobe énor
 
 L'inscription via les services annexes comme Google a été choisi pour faciliter la création de compte étant présent sur pratiquement toutes les applications et sites Web de nos jours.
 
-> Par exemple notre persona *Titouan* qui utilise fréquemment des applications mobiles, il se peut que sur chacune d'elles, il passe par l'alternative de créations à partir de Google qui facilite grandement les inscriptions sur de nouveaux sites, ainsi retrouver cette fonctionnalité lui sera nécessaire.
+> Par exemple pour notre persona *Titouan* qui utilise fréquemment des applications mobiles, il se peut que sur chacune d'elles, il passe par l'alternative de création de compte à partir de Google qui facilite grandement les inscriptions sur de nouveaux sites, ainsi retrouver cette fonctionnalité lui sera nécessaire.
 
-> Pour notre persona *Véronique* veut garder le contact avec ses proches, un album sans sociabilité ne lui sera pas nécessaire alors elle a besoin de pouvoir interagir avec ses proches sur une application dédiée pour le partage de souvenirs et les réseaux sociaux étant trop compliqués d'utilisation car permettant de faire bien plus comme créer des réels, etc.. notre application se retrouve facile d'utilisation et aussi convivial qu'un bon album physique.
+> Pour notre persona *Véronique* qui veut garder le contact avec ses proches, un album sans sociabilité ne lui sera pas nécessaire alors elle a besoin de pouvoir interagir avec ses proches sur une application dédiée pour le partage de souvenirs et les réseaux sociaux étant trop compliqués d'utilisation car permettant de faire bien plus comme créer des réels, etc.. notre application se retrouve facile d'utilisation et aussi convivial qu'un bon album physique.
 
 * _**La réorganisation du menu principal**_ : 
 
-Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
+Au tout début, lors de la connexion à l'application, nous avions choisi d'opter pour ce type de design : 
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/OldHomePage.png)
 
-Mais nous avons jugé plus appropriés de revoir cette disposition en y apportant du comfort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours plus rendre fluide l'experience utilisateur. 
+Mais nous avons jugé plus approprié de revoir cette disposition en y apportant du confort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours rendre plus fluide l'expérience utilisateur. 
 
-> Tous nos personas pourront en bénéficier dont notamment *Véronique* car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action. L'ajout du bouton paramètre est là aussi pour aller toujours plus en profondeur dans cette optique en pouvant servir de changement de thème (Dark mode) et bien d'autres...
+> Tous nos personas pourront en bénéficier dont notamment *Véronique* car cela facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action. L'ajout du bouton paramètre est là aussi pour aller toujours plus en profondeur dans cette optique en pouvant servir de changement de thème (Dark mode) et bien d'autres...
 
-* _**L'ajout d'une boutique**_ : Ce changement intervient dans un soucis de financement de l'application. En effet, à l'exception des pubs, nous n'avons pas de réels sources de revenus. Dans un besoin de les rendre le moins envahissant possible pour ne pas nuir à l'utilisation de notre application car pouvant inciter les utilisateurs à se tourner vers leur application natif d'album, nous avons opté pour l'ajout d'une boutique.
+* _**L'ajout d'une boutique**_ : Ce changement intervient dans un soucis de financement de l'application. En effet, à l'exception des pubs, nous n'avons pas de réels sources de revenus. Dans un besoin de les rendre le moins envahissant possible pour ne pas nuire à l'utilisation de notre application car pouvant inciter les utilisateurs à se tourner vers leur application native d'album, nous avons opté pour l'ajout d'une boutique.
 
-> Pour certains de nos utilisateurs potentiels qui souhaiteraient personnaliser au maximum leur album, cette boutique est là pour eux. Cela peut passer par: 
+> Pour certains de nos utilisateurs potentiels qui souhaiteraient personnaliser au maximum leurs albums, cette boutique est là pour eux. Cela peut passer par: 
 
 > ** L'ajout de photos et vidéos lourds et plus d'espace de stockage
 
@@ -111,19 +111,20 @@ Mais nous avons jugé plus appropriés de revoir cette disposition en y apportan
 
 > ** L'ajout de création de plus d'albums photos, etc...
 
-La liste des possibilités de la boutique est encore en pleine révision.
+> ** L'ajout de la customisation d'albums photos via des fonds personnalisables par exemple
 
+La liste des possibilités de la boutique est encore en pleine révision.
 
 ### Fonctionnalités
 
 Parmi les fonctionnalités en date déjà présentes, on peut retrouver : 
 
-** _**L'implémentation de la fonctionnalité de connexion et inscription**_ : Pour effectuer cela, nous nous sommes concentrés sur la mise en place de *firebase* sur notre projet depuis lequel nous administrons la création de compte et la gestion des utilisateurs.
+** _**L'implémentation de la fonctionnalité de connexion et inscription**_ : Pour effectuer cela, nous nous sommes concentrés sur la mise en place de *Firebase* sur notre projet depuis lequel nous administrons la création de compte et la gestion des utilisateurs.
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/firebaseAuth.png)
 
-** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utiliser les fonctions de l'outil navController et firebase en ce qui s'agit de conserver les informations de connexion (Session)
+** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utilisé les fonctions de l'outil navController et Firebase en ce qui s'agit de conserver les informations de connexion (Session).
 
-** _**L'implémentation de l'édition de la page profil**_ : (En cours de debuggage) Les bugs présent sont notamment du au "rememberNavController" que l'on arrive pas à utiliser ainsi que le popUpTo qui ne fonctionne pas.
+** _**L'implémentation de l'édition de la page profil**_ : (En cours de débogage) Les bugs présents sont notamment dûs au "rememberNavController" que l'on arrive pas à utiliser ainsi que le popUpTo qui ne fonctionne pas.
  
 ## Final
