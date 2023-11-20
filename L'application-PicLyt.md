@@ -79,7 +79,7 @@ Nous avons effectué un premier rendu au cours de la conception de notre applica
 
 Au cours de multiples brainstorming, nous avons choisi d'apporter certains changements majeurs dans notre vision de l'utilisation de notre application. Certaines peuvent être qualifiés d'accessoires mais apportent tout de même un comfort d'utilisation non négligeable. Parmi les changements opérés, on retrouve : 
 
-* La création de compte et l'inscription via les services annexes comme Google : 
+* _**La création de compte et l'inscription via les services annexes comme Google**_ : 
 
 Ce changement intervient notamment car nous avons jugé important la création de compte obligatoire pour profiter au maximum des fonctionnalités de l'application comme notamment "Mettre des commentaires et rejoindre des albums". En effet, au premier abord, cela était facultatif au même titre que *visionner des vidéos Youtube sans compte est possible mais ne permet pas l'ajout de commentaire ou de Like par exemple*. 
 
@@ -89,7 +89,7 @@ L'inscription via les services annexes comme Google a été choisi pour facilite
 
 Par exemple notre persona commun comme 
 
-*`_** La réorganisation du menu principal**_` : 
+* _**La réorganisation du menu principal**_ : 
 
 Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
 
@@ -98,7 +98,7 @@ Mais nous avons jugé plus appropriés de revoir cette disposition en y apportan
 
 Tous nos personas pourront en bénéficier dont notamment ***** car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action.
 
-* Changement N*3 : 
+* _**Changement N*3**_ : 
 
 
 ### Fonctionnalités
