@@ -77,7 +77,29 @@ Nous avons effectué un premier rendu au cours de la conception de notre applica
 
 ### Evolution du concept de l'application
 
-(Il est très probable que le concept ait changé entre la présentation du concept de l’application et la présentation du prototype alpha. Documentez et justifiez les changements que vous avez mis en place. Assurez-vous de justifier ces changements en prenant en compte vos personas, l’utilisabilité de votre application ainsi que la faisabilité des modifications proposées. Au moins trois changements ont été explorés ou mis en place. Une justification complète est présentée pour chaque modification, faisant référence aux personas, l’impact des modifications proposées sur l’utilisabilité de l’application ainsi que la faisabilité des modifications proposées. Les changements proposés sont clairement visuellement présentés via l’utilisation de wireframes (avant vs après pour chaque changement))
+Au cours de multiples brainstorming, nous avons choisi d'apporter certains changements majeurs dans notre vision de l'utilisation de notre application. Certaines peuvent être qualifiés d'accessoires mais apportent tout de même un comfort d'utilisation non négligeable. Parmi les changements opérés, on retrouve : 
+
+* La création de compte et l'inscription via les services annexes comme Google : 
+
+Ce changement intervient notamment car nous avons jugé important la création de compte obligatoire pour profiter au maximum des fonctionnalités de l'application comme notamment "Mettre des commentaires et rejoindre des albums". En effet, au premier abord, cela était facultatif au même titre que *visionner des vidéos Youtube sans compte est possible mais ne permet pas l'ajout de commentaire ou de Like par exemple*. 
+
+Laisser cette liberté à l'utilisateur de créer ou non un compte englobe énormément de soucis au niveau même de ce que l'on veut apporter avec notre application car cela reviendrait à être un simple album comme les logiciels tiers déjà présent sur l'appareil de tout un chacun.
+
+L'inscription via les services annexes comme Google a été choisi pour faciliter la création de compte étant présent sur pratiquement toutes les applications et sites Web de nos jours.
+
+Par exemple notre persona commun comme 
+
+* La réorganisation du menu principal : 
+
+Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
+
+
+Mais nous avons jugé plus appropriés de revoir cette disposition en y apportant du comfort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours plus rendre fluide l'experience utilisateur. 
+
+Tous nos personas pourront en bénéficier dont notamment ***** car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action.
+
+* Changement N*3 : 
+
 
 ### Fonctionnalités
 
