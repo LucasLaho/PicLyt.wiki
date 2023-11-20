@@ -101,10 +101,12 @@ Mais nous avons jugé plus appropriés de revoir cette disposition en y apportan
 
 > Tous nos personas pourront en bénéficier dont notamment *Véronique* car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action. L'ajout du bouton paramètre est là aussi pour aller toujours plus en profondeur dans cette optique en pouvant servir de changement de thème (Dark mode) et bien d'autres...
 
-* _**L'ajout d'une boutique**_ : Ce changement intervient dans un soucis de financement de l'application. En effet, à l'exception des pubs et du fait que l'on souhaite les rendre le moins envahissant possible, nous avons opté pour l'ajout d'une boutique pour certains utilisateurs qui souhaiteraient personnaliser au maximum leur album. Cela peut passer par : 
+* _**L'ajout d'une boutique**_ : Ce changement intervient dans un soucis de financement de l'application. En effet, à l'exception des pubs et du fait que l'on souhaite les rendre le moins envahissant possible, nous avons opté pour l'ajout d'une boutique pour certains utilisateurs qui souhaiteraient personnaliser au maximum leur album. Cela peut passer par: 
 
 ** L'ajout de photos et vidéos lourds et plus d'espace de stockage
+
 ** L'abonnement mensuel pour retirer les pubs
+
 ** L'ajout de création de plus d'albums photos, etc...
 
 La liste des possibilités de la boutique est encore en pleine révision.
