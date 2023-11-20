@@ -99,7 +99,7 @@ Au tout début, lors de la connexion à l'application on avait choisi d'opter po
 
 Mais nous avons jugé plus appropriés de revoir cette disposition en y apportant du comfort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours plus rendre fluide l'experience utilisateur. 
 
-Tous nos personas pourront en bénéficier dont notamment ***** car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action.
+Tous nos personas pourront en bénéficier dont notamment *Véronique* car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action. L'ajout du bouton paramètre est là aussi pour aller toujours plus en profondeur dans cette optique en pouvant servir de changement de thème (Dark mode) et bien d'autres...
 
 * _**Changement N*3**_ : 
 
