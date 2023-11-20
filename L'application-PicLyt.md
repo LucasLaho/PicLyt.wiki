@@ -101,11 +101,24 @@ Mais nous avons jugé plus appropriés de revoir cette disposition en y apportan
 
 > Tous nos personas pourront en bénéficier dont notamment *Véronique* car on facilitera l'utilisation de l'application à une main en restreignant au maximum le besoin du persona à vouloir accéder à un bouton ou effectuer une action. L'ajout du bouton paramètre est là aussi pour aller toujours plus en profondeur dans cette optique en pouvant servir de changement de thème (Dark mode) et bien d'autres...
 
-* _**Changement N*3**_ : 
+* _**L'ajout d'une boutique**_ : Ce changement intervient dans un soucis de financement de l'application. En effet, à l'exception des pubs et du fait que l'on souhaite les rendre le moins envahissant possible, nous avons opté pour l'ajout d'une boutique pour certains utilisateurs qui souhaiteraient personnaliser au maximum leur album. Cela peut passer par : 
+** L'ajout de photos et vidéos lourds et plus d'espace de stockage
+** L'abonnement mensuel pour retirer les pubs
+** L'ajout de création de plus d'albums photos, etc...
+
+La liste des possibilités de la boutique est encore en pleine révision.
 
 
 ### Fonctionnalités
 
 (Le prototype alpha devrait permettre l’utilisation des fonctionnalités et interfaces principales de votre application. Le journal de conception doit faire état des fonctionnalités que vous avez intégrées dans votre application, les approches et outils utilisés pour en faire l’implémentation (activités, fragments, services, bases de données, etc.))
 
+Parmi les fonctionnalités en date déjà présentes, on peut retrouver : 
+** _**L'implémentation de la fonctionnalité de connexion et inscription**_ : Pour effectuer cela, nous nous sommes concentrés sur la mise en place de *firebase* sur notre projet depuis lequel nous administrons la création de compte et la gestion des utilisateurs.
+
+
+** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utiliser les fonctions de l'outil navController et firebase en ce qui s'agit de conserver les informations de connexion (Session)
+
+** _**L'implémentation de l'édition de la page profil**_ : (En cours de debuggage) Les bugs présent sont notamment du au "rememberNavController" que l'on arrive pas à utiliser ainsi que le popUpTo qui ne fonctionne pas.
+ 
 ## Final
