@@ -87,12 +87,15 @@ Laisser cette liberté à l'utilisateur de créer ou non un compte englobe énor
 
 L'inscription via les services annexes comme Google a été choisi pour faciliter la création de compte étant présent sur pratiquement toutes les applications et sites Web de nos jours.
 
-Par exemple notre persona commun comme 
+- Par exemple notre persona *Titouan* qui utilise fréquemment des applications mobiles, il se peut que sur chacune d'elles, il passe par l'alternative de créations à partir de Google qui facilite grandement les inscriptions sur de nouveaux sites, ainsi retrouver cette fonctionnalité lui sera nécessaire.
+
+- Pour notre persona *Véronique* veut garder le contact avec ses proches, un album sans sociabilité ne lui sera pas nécessaire alors elle a besoin de pouvoir interagir avec ses proches sur une application dédiée pour le partage de souvenirs et les réseaux sociaux étant trop compliqués d'utilisation car permettant de faire bien plus comme créer des réels, etc.. notre application se retrouve facile d'utilisation et aussi convivial qu'un bon album physique.
 
 * _**La réorganisation du menu principal**_ : 
 
 Au tout début, lors de la connexion à l'application on avait choisi d'opter pour ce type de design : 
 
+https://github.com/LucasLaho/PicLyt/blob/main/images/OldHomePage.png
 
 Mais nous avons jugé plus appropriés de revoir cette disposition en y apportant du comfort d'utilisation comme descendre le bouton "ajouter" vers la barre de navigation et inclure un bouton "Home" pour faciliter le retour entre plusieurs grosses navigations. Ceci pour toujours plus rendre fluide l'experience utilisateur. 
 
