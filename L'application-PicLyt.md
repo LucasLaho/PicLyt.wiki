@@ -123,8 +123,8 @@ Parmi les fonctionnalités en date déjà présentes, on peut retrouver :
 
 ![](https://github.com/LucasLaho/PicLyt/blob/main/images/firebaseAuth.png)
 
-** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utilisé les fonctions de l'outil navController et Firebase en ce qui s'agit de conserver les informations de connexion (Session).
+** _**L'implémentation de la navigation entre nos différentes interfaces**_ : Pour effectuer cela, nous avons utilisé les fonctions de l'outil navController et Firebase en ce qui s'agit de conserver les informations de connexion (Session). Il y a toujours un problème présent qui nous permet de revenir sur l'écran d'accueil une fois déconnecté, mais seulement dans certaines conditions que nous n'avons pas encore décelées.
 
 ** _**L'implémentation de l'édition de la page profil**_ : (En cours de débogage) Les bugs présents sont notamment dûs au "rememberNavController" que l'on arrive pas à utiliser ainsi que le popUpTo qui ne fonctionne pas.
- 
+
 ## Final
