@@ -128,3 +128,11 @@ Parmi les fonctionnalités en date déjà présentes, on peut retrouver :
 ** _**L'implémentation de l'édition de la page profil**_ : (En cours de débogage) Les bugs présents sont notamment dûs au "rememberNavController" que l'on arrive pas à utiliser ainsi que le popUpTo qui ne fonctionne pas.
 
 ## Final
+
+### Evolution de l'application
+
+### Fonctionnalités
+
+### Tests d'utilisabilité
+
+Lors des derniers tests d'utilisabilité, la navigation et le système d'authentification avaient été testés et les résultats montraient que les tâches associées étaient considérées comme très faciles à réaliser. Cependant, plusieurs points à revoir avaient été mis en avant :
