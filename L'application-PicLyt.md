@@ -135,8 +135,8 @@ Parmi les fonctionnalités en date déjà présentes, on peut retrouver :
 
 ### Tests d'utilisabilité
 
-Lors des derniers tests d'utilisabilité, la navigation et le système d'authentification avaient été testés via deux SEQ et un SUS. Les résultats des SEQ montraient que les tâches associées étaient considérées comme très faciles à réaliser avec une moyenne d'environ 6/7 pour les deux. Cela était aussi visible au niveau du SUS puisque les résultats étaient positifs et ne mettaient pas en avant de problème majeur.
-
+Lors des derniers tests d'utilisabilité, la navigation et le système d'authentification avaient été testés via deux SEQ et un SUS visibles dans l'image ci-dessous. Les résultats des SEQ montraient que les tâches associées étaient considérées comme très faciles à réaliser avec une moyenne d'environ 6/7 pour les deux. Cela était aussi visible au niveau du SUS puisque les résultats étaient positifs et ne mettaient pas en avant de problème majeur.
+![](https://github.com/LucasLaho/PicLyt/blob/main/images/testsprog.JPG)
 Cependant, plusieurs commentaires nous avaient été faits et voici comment nous les avons réglés :
 - Au niveau de la barre de navigation, l'ordre des icônes n'était pas considéré comme étant pratique ou usuel. Pour régler le soucis, nous avons placé l'icône "Profil" tout à droite et l'icône "Accueil" tout à gauche.
 - Les écrans de connexion et d'inscription étaient trop semblables et le passage de l'un à l'autre n'était pas toujours notifié immédiatement par les testeurs. Pour régler le soucis, nous avons ajouté un titre "Connexion" et "Inscription" au dessus des TextField. Plus tard, nous avons ajouté le bouton de connexion via Google qui est venu de nouveau différencier les deux écrans. 
