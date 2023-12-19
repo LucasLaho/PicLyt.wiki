@@ -131,7 +131,22 @@ Parmi les fonctionnalités en date déjà présentes, on peut retrouver :
 
 ### Evolution de l'application
 
+L'application a subi d'innombrables évolutions du prototype à l'alpha puis à la Bêta actuelle. On a commencé par opter par une BDD PostgreSQL puis nous nous sommes dirigés vers Firebase après avoir suivi les conseils du professeur en cours. 
+
+Nous avons décidé d'ajouter une interface de "Boutique" pour pouvoir financer notre projet car jugeant les publicités très envahissantes. Le fonctionnement de la boutique est la suivante : 
+
+- Plus d'espace de stockage pour les médias
+- Pas de pubs (Les pubs de base seront très peu présentes)
+- Personnaliser son fond d'écran et son profil (Comme Discord par exemple)
+
+Ensuite nous nous sommes plongés sur une architecture au départ simpliste comme Google Photos puis avons décidé de nous démarquer en associant l'esthétique de Apple Photos avec celles des applications modernes (Barre de navigation, etc...) et aussi de nos goûts personnels.
+
 ### Fonctionnalités
+
+Les fonctionnalités présentes sur l'application sont les suivantes : 
+- **Création d'albums** : Les utilisateurs peuvent créer des albums et y ajouter des médias (Photos et vidéos)
+- **Partage d'albums** : Les utilisateurs peuvent partager leurs albums avec des amis et ils pourront uniquement le consulter sans le modifier
+- **Système d'amis** : Inviter des utilisateurs au moyen de leur pseudonyme pour les ajouter en tant que ami. Ils recevront une notification de leur côté
 
 ### Tests d'utilisabilité
 
